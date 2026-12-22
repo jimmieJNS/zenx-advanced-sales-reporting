@@ -1,0 +1,35 @@
+# zenX Advanced Sales Reporting — instructions
+
+1. Install via Plugin Manager, then open **Reports > zenX Advanced Sales Reporting**.
+2. Pick a period, or just type From/To dates (Period switches to Custom automatically), channel and manufacturer, then
+   **Run report**. Every tab uses the same filters.
+3. **Overview** shows profit and margin. Watch **cost coverage**: below
+   100% means some sold lines have no cost on the product, so profit only
+   covers the lines that do. Fill in product costs to raise coverage.
+4. **Products / Categories / Manufacturers** highlight rows under the
+   low-margin threshold (Settings tab, default 10%).
+5. **Cashiers** and the POS tender split fill in once zenX POS sales exist;
+   legacy POS and online sales appear under **Tenders** by payment method.
+6. **Report CSV** downloads the current tab with the current filters.
+   **Print** gives a clean paper/PDF copy.
+7. **Accounting export** downloads a balanced summary journal for the dates
+   shown (one entry per day, or one for the whole period — Settings):
+   QuickBooks Desktop (IIF), QuickBooks Online (CSV), Xero, Wave,
+   FreshBooks, Sage or Accounting CSV. Sales tax goes to the Sales Tax Payable
+   account, so an accountant can import the month instead of re-typing it.
+   Set the account names/codes in Settings to match the accounting program's
+   chart of accounts first. Import each period once only, and back up the
+   accounting file before importing. Wave and FreshBooks cannot import
+   journal entries from CSV in their own screens — those files are for
+   Wave Connect / an accountant or importer.
+8. Settings: excluded order statuses (default Cancelled, Refunded,
+   Quote Only), the low-margin threshold, and the accounting account mapping.
+
+
+## Graphs
+
+Overview shows a sales trend column chart (gross sales bars with an orders line). Products, Categories and Manufacturers show top-10 revenue vs profit bar charts, and Tenders shows payment-method and zenX POS tender share charts. Charts are self-contained SVG/CSS (no external library) and print with the report. The **Trend graph** dropdown (Hourly / Daily / Weekly / Monthly / Yearly / Year to date) reloads by itself and its range overrides Period/From/To for the graph only — Monthly really shows all months, Yearly all years; the cards above still use the dates you picked.
+
+9. Settings layout: sections open and close, the search box jumps to a
+   setting, Expand all / Collapse all open or close every section, and the
+   sticky Save bar at the bottom warns if you have unsaved changes.
