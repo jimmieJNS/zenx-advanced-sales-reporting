@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * zenX Advanced Sales Reporting — admin.
  * Overview with profit/margin, trend, products, categories,
@@ -363,7 +364,7 @@ body.zenx-dark .zsr-note,body.zenx-dark .zsr-subtitle{color:#555}}
 <body>
 <?php require DIR_WS_INCLUDES . 'header.php'; ?>
 <div class="container-fluid zsr-admin">
-<h1>zenX Advanced Sales Reporting<span class="zsr-version">v1.2.6</span></h1>
+<h1>zenX Advanced Sales Reporting<span class="zsr-version">v1.2.7</span></h1>
 <p class="zsr-subtitle">Sales, profit and margin for the dates you pick — every tab uses the same
 filters below.<span class="zsr-badge"><?php echo zsr_e($f['from']); ?> to <?php echo zsr_e($f['to']); ?></span><span
 class="zsr-badge"><?php echo zsr_e($tabs[$tab]); ?></span></p>

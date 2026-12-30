@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Advanced Sales Reporting — reporting engine.
  * Original code. Reads orders / orders_products / orders_total,
