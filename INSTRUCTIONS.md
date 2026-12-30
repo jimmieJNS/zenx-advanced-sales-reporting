@@ -33,3 +33,7 @@ Overview shows a sales trend column chart (gross sales bars with an orders line)
 9. Settings layout: sections open and close, the search box jumps to a
    setting, Expand all / Collapse all open or close every section, and the
    sticky Save bar at the bottom warns if you have unsaved changes.
+
+## Compatibility and changelog
+
+- **v1.2.6 (2026-12-23):** Zen Cart **2.0.0 through 2.2.3**, PHP 8.0 or later (Zen Cart 2.2.x itself requires PHP 8.2+). Installer compatibility for Zen Cart 2.0.0/2.0.1 (ScriptedInstallHelpers arrived in 2.0.1 and the configuration-group signature changed in 2.1.0). No settings, data or feature changes.

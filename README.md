@@ -1,6 +1,6 @@
-# zenX Advanced Sales Reporting v1.2.5
+# zenX Advanced Sales Reporting v1.2.6
 
-Sales reporting for Zen Cart 2.2.2 / 2.2.3, encapsulated, no core edits.
+Sales reporting for Zen Cart 2.0.0 through 2.2.3, encapsulated, no core edits.
 
 ## What it reports
 - **Overview:** gross sales, orders, average order, merchandise vs labor/virtual
@@ -56,3 +56,7 @@ Each tab is its own sectioned card with a heading and help text; filter and
 Settings labels sit left with fields right. Settings has a search box,
 Expand all / Collapse all, and a sticky Save bar that warns about unsaved
 changes. Layout only — no setting, export or calculation changed.
+
+## Compatibility and changelog
+
+- **v1.2.6 (2026-12-23):** Zen Cart **2.0.0 through 2.2.3**, PHP 8.0 or later (Zen Cart 2.2.x itself requires PHP 8.2+). Installer compatibility for Zen Cart 2.0.0/2.0.1 (ScriptedInstallHelpers arrived in 2.0.1 and the configuration-group signature changed in 2.1.0). No settings, data or feature changes.
